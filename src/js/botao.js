@@ -12,7 +12,7 @@ async function gerarUmConselhoAleatorio(){
     const json = await resposta.json();
     const id = json.slip.id;
     const conselho = json.slip.advice;
-    conselhoNumero.innerText = id;
+    conselhoNumero.innerText = `ADVICE #${id}`;
     conselhoTexto.innerText = `"${conselho}"`;
 }
 
