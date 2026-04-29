@@ -21,14 +21,14 @@ main {
     font-size: 1.4rem;
     letter-spacing: .2rem;
     color: var(--green-300);
-    margin-bottom: 1rem;
+    margin-bottom: 3rem;
 }
 .container .texto-conselho {
     font-size: 2.8rem;
     font-weight: 800;
     text-align: center;
     color: var(--blue-200);
-    margin-bottom: 2rem;
+    margin-bottom: 4rem;
 }
 
 .container .divisoria {
@@ -37,14 +37,14 @@ main {
 }
 
 .container .botao {
-    width: 4rem;
-    height: 4rem;
+    width: 6rem;
+    height: 6rem;
     background-color: var(--green-300);
     border-radius: 50%;
     transform: translateY(50%);
+    transition: 0.2s ease-in-out;
 }
 
 .container .botao:hover {
     box-shadow: 0rem 0rem 2rem var(--green-300);
-    transition: 0.2s ease-in-out;
 }

@@ -2,8 +2,6 @@ const botao = document.getElementById("botao-dado");
 const conselhoNumero = document.getElementById("numero");
 const conselhoTexto = document.getElementById("conselho");
 
-
-
 async function gerarUmConselhoAleatorio() {
     try {
         const url = "https://api.adviceslip.com/advice";
